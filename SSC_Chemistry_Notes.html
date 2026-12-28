@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SSC रसायन विज्ञान – संपूर्ण हिंदी नोट्स</title>
+<meta name="description" content="SSC एवं प्रतियोगी परीक्षाओं के लिए रसायन विज्ञान के संपूर्ण टॉपिक-वाइज हिंदी नोट्स।">
+<style>
+:root{color-scheme:light;--desk:#cfd8d5;--paper:#fbfcfa;--ink:#1d2624;--mark:#1f6f63;--soft:#62706c;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--desk:#0e1413;--paper:#19211f;--ink:#e3e9e6;--mark:#6fc7b6;--soft:#93a29e}}
+:root[data-theme=dark]{color-scheme:dark;--desk:#0e1413;--paper:#19211f;--ink:#e3e9e6;--mark:#6fc7b6;--soft:#93a29e}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--desk);color:var(--ink);font-family:"Noto Serif Devanagari",serif;display:flex;flex-direction:column;max-width:520px;margin:auto;padding:10px;gap:10px}
+.bar{display:flex;gap:6px;justify-content:space-between}
+button{flex:1;font:inherit;font-size:14px;padding:8px 4px;border:1px solid var(--mark);border-radius:6px;background:var(--paper);color:var(--ink)}
+#book{flex:1;position:relative;perspective:1600px;overflow:hidden;touch-action:pan-y;min-height:0}
+.page{position:absolute;inset:0;background:var(--paper);border-radius:4px 10px 10px 4px;padding:26px 22px;overflow-y:auto;transform-origin:left center;backface-visibility:hidden;box-shadow:4px 0 14px #0004;font-size:var(--fs,19px);line-height:1.8}
+.page h2{margin:0 0 14px;color:var(--mark);font-size:1.3em;line-height:1.4}
+.page ul{padding-left:20px}
+.foot{display:flex;align-items:center;gap:10px;color:var(--soft);font-size:14px}
+.foot input{flex:1;accent-color:var(--mark)}
+html,body,body *{touch-action:none}
+body.scrolls,body.scrolls *{touch-action:pan-y}
+body,body.scrolls input{touch-action:none}
+body{user-select:none;-webkit-user-select:none;overscroll-behavior:none}
+.page{display:none}
+.page.leaf{display:block;z-index:2;overflow:hidden;box-shadow:none;pointer-events:none}
+.curl{position:absolute;inset:0;width:100%;height:100%;z-index:3;overflow:hidden;pointer-events:none}
+.page.cover{background:linear-gradient(90deg,#062b1f 0 14px,#2b6b52 14px 17px,#0f4c37 17px);color:#f3d98b;text-align:center;border-radius:3px 12px 12px 3px;overflow:hidden;padding:22px 18px 22px 32px}
+.frame{min-height:100%;border:3px double #d9b65c;border-radius:6px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding:18px}
+.cover h1{margin:0;font-size:2em;line-height:1.45}
+.cover p{margin:0}
+.leafpic{width:72px;height:72px;background:#d9b65c;border-radius:0 70% 0 70%}
+.page{overflow:hidden}
+.page.cover{font-size:18px;overflow:hidden}
+.page li.cont{list-style:none}
+.bar button{font-size:13px;white-space:nowrap}
+:root.full body{padding-top:max(10px,calc(38px - env(safe-area-inset-top,0px)));padding-bottom:max(10px,calc(30px - env(safe-area-inset-bottom,0px)))}
+.page *+h2{margin-top:20px}
+.page:not(.cover){padding-bottom:10px}
+.page p,.page ul{margin:0 0 8px}
+.page h2{margin-bottom:8px}
+.page *+h2{margin-top:10px}
+.bar{position:relative}
+.bar button{flex:none;min-width:48px;padding:8px 14px;font-size:15px}
+#menu{position:absolute;top:calc(100% + 6px);right:0;z-index:9;width:230px;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px;background:var(--paper);border:1px solid var(--mark);border-radius:10px;box-shadow:0 8px 24px #0005}
+#menu[hidden]{display:none}
+#menu .wide{grid-column:1/-1}
+.wa{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;width:100%;padding:10px;border-radius:40px;background:#128c4a;color:#fff;text-decoration:none;font-size:16px}
+.wa svg{width:24px;height:24px;fill:#fff}
+.wa em{font-style:normal;font-weight:700;background:#fff;color:#0b6b37;border-radius:30px;padding:2px 14px;animation:bubble 1.2s ease-in-out infinite}
+@keyframes bubble{50%{transform:scale(1.12)}}
+@media(prefers-reduced-motion:reduce){.wa em{animation:none}}
+</style>
+</head>
+<body>
+<div class="bar"><button id="full">⛶ Full</button><button id="gear" aria-label="Settings" aria-expanded="false">⚙</button>
+<div id="menu" hidden><button id="prev">‹ Prev</button><button id="next">Next ›</button><button id="minus">A−</button><button id="plus">A+</button><button id="night" class="wide"></button><button id="turnmode" class="wide"></button></div></div>
+<main id="book">
+<section class="page cover"><div class="frame"><div class="leafpic" aria-hidden="true"></div><h1>रसायन विज्ञान</h1><p>SSC Chemistry</p><p><small>संपूर्ण टॉपिक-वाइज हिंदी नोट्स</small></p><p><small>खोलने के लिए swipe करें</small></p><p><b>Created by Ranbir</b></p>
+<a class="wa" href="https://whatsapp.com/channel/0029Vb97ueGDjiOiBLvvLK0W" target="_blank" rel="noopener"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.5.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg><span>WhatsApp Channel</span><em>Follow करें</em></a></div></section>
+<section class="page"><h2>इस पुस्तक का उपयोग कैसे करें</h2>
+<p>यह पुस्तक SSC तथा अन्य प्रतियोगी परीक्षाओं के सामान्य विज्ञान स्तर के लिए रसायन विज्ञान के टॉपिक-वाइज हिंदी नोट्स पर आधारित है।</p>
+<ul>
+<li>पहले मूल अवधारणा समझें, फिर परिभाषाएँ, उदाहरण और अपवाद दोहराएँ।</li>
+<li>रासायनिक सूत्र, रंग, गैसों के उपयोग और वैज्ञानिकों के योगदान पर विशेष ध्यान दें।</li>
+<li>हर अध्याय के अंत में दिए गए त्वरित प्रश्नों से स्वयं को जाँचें।</li>
+<li>संख्यात्मक प्रश्नों में सूत्र, इकाई और गणना—तीनों लिखने का अभ्यास करें।</li>
+</ul>
+<p><b>विषय-सूची:</b> पदार्थ की अवस्थाएँ, परमाणु संरचना, अणु व बंध, आवर्त सारणी, सूत्र व संयोजकता, अभिक्रियाएँ, अम्ल-क्षार-लवण, धातु-अधातु, कार्बन, गैसें, विलयन, दैनिक जीवन, ईंधन, पर्यावरण, वैज्ञानिक, पुनरावृत्ति और MCQ।</p>
+</section>
+<section class="page"><h2>1. पदार्थ एवं उसकी अवस्थाएँ</h2>
+<p><b>पदार्थ:</b> वह वस्तु जिसका द्रव्यमान होता है और जो स्थान घेरती है। पदार्थ परमाणु, अणु या आयन जैसे सूक्ष्म कणों से बना होता है।</p>
+<ul>
+<li><b>ठोस:</b> निश्चित आकार और आयतन; कण पास-पास तथा आकर्षण बल अधिक। उदाहरण—बर्फ, लोहा, नमक।</li>
+<li><b>द्रव:</b> निश्चित आयतन, पर आकार पात्र के अनुसार; कण एक-दूसरे पर फिसल सकते हैं। उदाहरण—पानी, तेल, पारा।</li>
+<li><b>गैस:</b> न निश्चित आकार, न निश्चित आयतन; कण दूर-दूर और तेज गति में। उदाहरण—ऑक्सीजन।</li>
+<li><b>प्लाज्मा:</b> आयनीकृत गैस जिसमें स्वतंत्र आयन और इलेक्ट्रॉन होते हैं। उदाहरण—सूर्य, बिजली की चमक।</li>
+</ul>
+<p><b>अवस्था परिवर्तन:</b> गलन—ठोस से द्रव; जमना—द्रव से ठोस; वाष्पीकरण—द्रव से गैस; संघनन—गैस से द्रव; ऊर्ध्वपातन—ठोस से सीधे गैस; निक्षेपण—गैस से सीधे ठोस।</p>
+<ul>
+<li><b>ऊर्ध्वपातन के उदाहरण:</b> कपूर, आयोडीन और अमोनियम क्लोराइड।</li>
+<li><b>भौतिक परिवर्तन:</b> रासायनिक पहचान नहीं बदलती—बर्फ पिघलना, कागज काटना।</li>
+<li><b>रासायनिक परिवर्तन:</b> नया पदार्थ बनता है—लोहे में जंग लगना, दूध खट्टा होना।</li>
+</ul>
+<p><b>तत्व:</b> एक ही प्रकार के परमाणुओं से बना शुद्ध पदार्थ। <b>यौगिक:</b> दो या अधिक तत्व निश्चित अनुपात में रासायनिक रूप से जुड़े हों। <b>मिश्रण:</b> पदार्थ किसी भी अनुपात में मिले हों और अपने गुण बनाए रखें।</p>
+<p><b>समांगी मिश्रण:</b> हर भाग में समान संरचना—वायु, नमक का घोल। <b>विषमांगी मिश्रण:</b> असमान संरचना—तेल-पानी, रेत-पानी।</p>
+</section>
+<section class="page"><h2>2. परमाणु की संरचना और परमाणु संख्या</h2>
+<p>परमाणु किसी तत्व का सबसे छोटा कण है जो उसके रासायनिक गुण बनाए रखता है। केंद्र में नाभिक होता है और उसके चारों ओर इलेक्ट्रॉन पाए जाते हैं।</p>
+<ul>
+<li><b>प्रोटॉन:</b> आवेश +1, सापेक्ष द्रव्यमान लगभग 1, नाभिक में।</li>
+<li><b>न्यूट्रॉन:</b> आवेश 0, सापेक्ष द्रव्यमान लगभग 1, नाभिक में।</li>
+<li><b>इलेक्ट्रॉन:</b> आवेश −1, सापेक्ष द्रव्यमान लगभग 1/1836, नाभिक के बाहर।</li>
+</ul>
+<p><b>परमाणु संख्या (Z)</b> = प्रोटॉनों की संख्या। उदासीन परमाणु में प्रोटॉन = इलेक्ट्रॉन। <b>द्रव्यमान संख्या (A)</b> = प्रोटॉन + न्यूट्रॉन। इसलिए न्यूट्रॉन = A − Z।</p>
+<ul>
+<li><b>समस्थानिक:</b> परमाणु संख्या समान, द्रव्यमान संख्या अलग। उदाहरण—प्रोटियम, ड्यूटेरियम, ट्रिटियम।</li>
+<li><b>समभारिक:</b> द्रव्यमान संख्या समान, परमाणु संख्या अलग। उदाहरण—आर्गन-40 और कैल्शियम-40।</li>
+<li><b>समन्यूट्रॉनिक:</b> न्यूट्रॉनों की संख्या समान।</li>
+<li><b>आयन:</b> इलेक्ट्रॉन खोने पर धनायन; इलेक्ट्रॉन पाने पर ऋणायन।</li>
+</ul>
+<p><b>इलेक्ट्रॉनिक विन्यास:</b> K, L, M, N कोशों की अधिकतम क्षमता क्रमशः 2, 8, 18, 32 है। सामान्य बोहर नियम 2n² है। बाहरी कोश के इलेक्ट्रॉन रासायनिक व्यवहार को प्रभावित करते हैं।</p>
+<p><b>उदाहरण:</b> H—1; C—2,4; O—2,6; Na—2,8,1; Mg—2,8,2; Cl—2,8,7; Ca—2,8,8,2।</p>
+</section>
+<section class="page"><h2>3. अणु, आयन और रासायनिक बंध</h2>
+<p><b>अणु:</b> किसी तत्व या यौगिक का सबसे छोटा कण जो स्वतंत्र रूप से रह सकता है और पदार्थ के गुण प्रदर्शित करता है। उदाहरण—H₂, O₂, H₂O।</p>
+<ul>
+<li><b>आयनिक बंध:</b> इलेक्ट्रॉन का स्थानांतरण; विपरीत आवेशों के आकर्षण से बंध। उदाहरण—NaCl, MgO।</li>
+<li><b>सहसंयोजक बंध:</b> परमाणुओं के बीच इलेक्ट्रॉन युग्म की साझेदारी। उदाहरण—H₂, O₂, CH₄।</li>
+<li><b>धात्विक बंध:</b> धातु धनायनों और विस्थापित/मुक्त इलेक्ट्रॉनों के बीच आकर्षण। उदाहरण—ताँबा, लोहा।</li>
+<li><b>हाइड्रोजन बंध:</b> हाइड्रोजन तथा अत्यधिक विद्युतऋणात्मक परमाणु के बीच विशेष आकर्षण; पानी के अणुओं में।</li>
+</ul>
+<p>आयनिक यौगिक सामान्यतः उच्च गलनांक वाले होते हैं। पिघली अवस्था या जलीय विलयन में आयन चल सकते हैं, इसलिए विद्युत का संचालन होता है; ठोस अवस्था में सामान्यतः नहीं।</p>
+<p><b>संयोजकता:</b> किसी परमाणु की संयोजन क्षमता। सामान्य संयोजकताएँ—H 1, O 2, N 3, C 4, Na 1, Mg 2, Al 3, Cl 1।</p>
+<p><b>बहुपरमाणुक आयन:</b> हाइड्रॉक्साइड OH⁻, नाइट्रेट NO₃⁻, कार्बोनेट CO₃²⁻, सल्फेट SO₄²⁻, अमोनियम NH₄⁺।</p>
+</section>
+<section class="page"><h2>4. तत्वों का वर्गीकरण एवं आधुनिक आवर्त सारणी</h2>
+<p>आधुनिक आवर्त नियम के अनुसार तत्वों के भौतिक और रासायनिक गुण उनके परमाणु क्रमांक के आवर्ती फलन होते हैं। आधुनिक आवर्त सारणी में <b>7 आवर्त</b> और <b>18 समूह</b> हैं।</p>
+<ul>
+<li>समूह में ऊपर से नीचे जाने पर सामान्यतः परमाणु आकार बढ़ता है।</li>
+<li>आवर्त में बाएँ से दाएँ जाने पर सामान्यतः परमाणु आकार घटता है।</li>
+<li>एक समूह के तत्वों के बाहरी इलेक्ट्रॉन विन्यास समान प्रकार के होते हैं, इसलिए गुण मिलते-जुलते हैं।</li>
+<li>धातुएँ मुख्यतः बाईं ओर और मध्य में; अधातुएँ दाईं ओर; उपधातुएँ सीढ़ीनुमा सीमा पर होती हैं।</li>
+<li>हाइड्रोजन की स्थिति विशेष है; इसमें क्षार धातुओं और हैलोजन दोनों से कुछ समानताएँ हैं।</li>
+</ul>
+<p><b>महत्वपूर्ण समूह:</b> समूह 1—क्षार धातु (हाइड्रोजन को छोड़कर); समूह 2—क्षारीय मृदा धातु; समूह 3–12—संक्रमण तत्व; समूह 17—हैलोजन; समूह 18—उत्कृष्ट/निष्क्रिय गैसें।</p>
+<p><b>आवर्तीय प्रवृत्तियाँ:</b> बाएँ से दाएँ परमाणु त्रिज्या घटती, धात्विक गुण घटता, आयनीकरण ऊर्जा और विद्युतऋणात्मकता सामान्यतः बढ़ती है। ऊपर से नीचे इसका सामान्य उलटा रुझान होता है।</p>
+<p><b>याद रखें:</b> फ्लोरीन सबसे अधिक विद्युतऋणात्मक तत्व है। हीलियम की बाहरी कोश पूर्ण होती है। उत्कृष्ट गैसें सामान्य परिस्थितियों में बहुत कम अभिक्रियाशील होती हैं।</p>
+</section>
+<section class="page"><h2>5. महत्वपूर्ण रासायनिक सूत्र</h2>
+<p>परीक्षाओं में सामान्य यौगिकों के नाम और सूत्र बार-बार पूछे जाते हैं।</p>
+<ul>
+<li>जल—H₂O; हाइड्रोजन पेरॉक्साइड—H₂O₂; अमोनिया—NH₃; मीथेन—CH₄।</li>
+<li>कार्बन डाइऑक्साइड—CO₂; कार्बन मोनोऑक्साइड—CO; सोडियम क्लोराइड—NaCl।</li>
+<li>कैल्शियम कार्बोनेट/चूना पत्थर—CaCO₃; बिना बुझा चूना—CaO; बुझा चूना—Ca(OH)₂।</li>
+<li>बेकिंग सोडा—NaHCO₃; वाशिंग सोडा—Na₂CO₃·10H₂O।</li>
+<li>कास्टिक सोडा—NaOH; कास्टिक पोटाश—KOH।</li>
+<li>जिप्सम—CaSO₄·2H₂O; प्लास्टर ऑफ पेरिस—CaSO₄·½H₂O।</li>
+<li>सल्फ्यूरिक अम्ल—H₂SO₄; हाइड्रोक्लोरिक अम्ल—HCl; नाइट्रिक अम्ल—HNO₃।</li>
+<li>एसिटिक अम्ल—CH₃COOH; फॉस्फोरिक अम्ल—H₃PO₄; सोडियम कार्बोनेट—Na₂CO₃।</li>
+<li>पोटैशियम परमैंगनेट—KMnO₄; कॉपर सल्फेट—CuSO₄·5H₂O।</li>
+<li>ब्लीचिंग पाउडर का प्रचलित सरलीकृत सूत्र—CaOCl₂।</li>
+</ul>
+</section>
+<section class="page"><h2>6. रासायनिक अभिक्रियाएँ एवं समीकरण</h2>
+<p>रासायनिक अभिक्रिया में एक या अधिक पदार्थ (अभिकारक) बदलकर नए पदार्थ (उत्पाद) बनाते हैं। समीकरण में अभिकारक बाईं ओर और उत्पाद दाईं ओर लिखे जाते हैं। समीकरण संतुलित होना चाहिए क्योंकि द्रव्यमान संरक्षण का नियम लागू होता है।</p>
+<ul>
+<li><b>संयोजन:</b> A + B → AB; उदाहरण 2H₂ + O₂ → 2H₂O।</li>
+<li><b>अपघटन:</b> AB → A + B; उदाहरण CaCO₃ → CaO + CO₂।</li>
+<li><b>विस्थापन:</b> A + BC → AC + B; अधिक क्रियाशील तत्व कम क्रियाशील को हटाता है।</li>
+<li><b>द्विविस्थापन:</b> AB + CD → AD + CB; आयनों का आदान-प्रदान।</li>
+<li><b>दहन:</b> पदार्थ ऑक्सीजन से अभिक्रिया करके ऊष्मा देता है।</li>
+<li><b>उदासीनीकरण:</b> अम्ल + क्षार → लवण + जल।</li>
+</ul>
+<p><b>ऊष्माक्षेपी:</b> ऊष्मा निकलती है—ईंधन का दहन, अम्ल-क्षार उदासीनीकरण। <b>ऊष्माशोषी:</b> ऊर्जा अवशोषित होती है—कुछ तापीय अपघटन अभिक्रियाएँ।</p>
+<p><b>ऑक्सीकरण:</b> इलेक्ट्रॉन का त्याग, ऑक्सीजन का जुड़ना या हाइड्रोजन का हटना। <b>अपचयन:</b> इलेक्ट्रॉन ग्रहण, ऑक्सीजन हटना या हाइड्रोजन जुड़ना। दोनों साथ हों तो रेडॉक्स अभिक्रिया।</p>
+<p><b>जंग लगना:</b> लोहे का ऑक्सीजन और नमी की उपस्थिति में जलयोजित आयरन ऑक्साइड में बदलना। रोकथाम—पेंट, तेल/ग्रीस, गैल्वनीकरण और मिश्रधातु बनाना।</p>
+<p>अभिक्रिया की गति तापमान, सांद्रता, सतह क्षेत्र और उत्प्रेरक से प्रभावित होती है। उत्प्रेरक गति बदलता है, पर अभिक्रिया के अंत में स्थायी रूप से खर्च नहीं होता।</p>
+</section>
+<section class="page"><h2>7. अम्ल, क्षार, लवण और सूचक</h2>
+<p><b>अम्ल:</b> जलीय विलयन में H⁺/H₃O⁺ आयन देते हैं और नीले लिटमस को लाल करते हैं। <b>क्षार:</b> जल में घुलनशील क्षार; जलीय विलयन में OH⁻ आयन देते हैं और लाल लिटमस को नीला करते हैं। <b>लवण:</b> सामान्यतः अम्ल और क्षार की अभिक्रिया से बनते हैं।</p>
+<p><b>pH पैमाना:</b> 25°C पर pH 7 से कम अम्लीय, 7 उदासीन और 7 से अधिक क्षारीय होता है। कम pH का अर्थ सामान्यतः अधिक अम्लीयता है।</p>
+<ul>
+<li><b>नीला लिटमस:</b> अम्ल में लाल; क्षार में नीला।</li>
+<li><b>लाल लिटमस:</b> अम्ल में लाल; क्षार में नीला।</li>
+<li><b>फिनॉल्फ्थेलीन:</b> अम्ल में रंगहीन; क्षार में गुलाबी।</li>
+<li><b>मिथाइल ऑरेंज:</b> अम्ल में लाल; क्षार में पीला।</li>
+<li><b>हल्दी:</b> अम्ल में पीली; क्षार में लाल-भूरी।</li>
+</ul>
+<p><b>दैनिक जीवन के अम्ल:</b> एसिटिक—सिरका; सिट्रिक—नींबू/संतरा; लैक्टिक—दही; टार्टरिक—इमली/अंगूर; फॉर्मिक—चींटी का डंक; ऑक्सैलिक—पालक सहित कई पौधे; हाइड्रोक्लोरिक—आमाशय के जठर रस में।</p>
+<ul>
+<li><b>बेकिंग सोडा (NaHCO₃):</b> बेकिंग में पदार्थ फुलाने और कुछ अग्निशामकों में।</li>
+<li><b>वाशिंग सोडा (Na₂CO₃·10H₂O):</b> कपड़े धोने और जल की स्थायी कठोरता हटाने में।</li>
+<li><b>ब्लीचिंग पाउडर:</b> जल कीटाणुशोधन और विरंजन में; सावधानी से संभालें।</li>
+<li><b>प्लास्टर ऑफ पेरिस:</b> पानी मिलाने पर जमकर जिप्सम बनाता है; साँचे और प्लास्टर में उपयोग।</li>
+</ul>
+</section>
+<section class="page"><h2>8. धातु, अधातु और मिश्रधातुएँ</h2>
+<p><b>धातुओं के सामान्य गुण:</b> चमकदार, सामान्यतः कठोर, तन्य और आघातवर्धनीय; ऊष्मा व विद्युत के अच्छे चालक। धातु ऑक्साइड सामान्यतः क्षारीय होते हैं, कुछ उभयधर्मी होते हैं।</p>
+<p><b>अधातुओं के सामान्य गुण:</b> सामान्यतः ऊष्मा और विद्युत के कुचालक; ठोस अधातु प्रायः भंगुर। अधातु ऑक्साइड सामान्यतः अम्लीय या उदासीन होते हैं।</p>
+<ul>
+<li>कमरे के ताप पर द्रव धातु—पारा (Hg)।</li>
+<li>कमरे के ताप पर द्रव अधातु—ब्रोमीन (Br₂)।</li>
+<li>सबसे हल्की धातु—लिथियम (Li)।</li>
+<li>सबसे कठोर प्राकृतिक पदार्थ—हीरा (कार्बन का अपररूप)।</li>
+<li>विद्युत का चालक अधातु—ग्रेफाइट।</li>
+<li>सोडियम और पोटैशियम बहुत क्रियाशील हैं; मिट्टी के तेल में सुरक्षित रखे जाते हैं।</li>
+</ul>
+<p><b>क्रियाशीलता श्रेणी:</b> पोटैशियम, सोडियम, कैल्शियम, मैग्नीशियम, एल्युमिनियम, जस्ता, लोहा, सीसा, हाइड्रोजन, ताँबा, पारा, चाँदी, सोना। ऊपर की धातु नीचे की धातु को उसके लवण विलयन से विस्थापित कर सकती है।</p>
+<ul>
+<li><b>पीतल:</b> ताँबा + जस्ता।</li><li><b>काँसा:</b> ताँबा + टिन।</li>
+<li><b>स्टील:</b> लोहा + कार्बन।</li><li><b>स्टेनलेस स्टील:</b> लोहा + क्रोमियम + प्रायः निकेल/कार्बन।</li>
+<li><b>सोल्डर (परंपरागत):</b> टिन + सीसा।</li><li><b>ड्यूरालुमिन:</b> एल्युमिनियम + ताँबा + मैग्नीशियम + मैंगनीज।</li>
+<li><b>नाइक्रोम:</b> निकेल + क्रोमियम (आमतौर पर लोहा भी)।</li>
+</ul>
+</section>
+<section class="page"><h2>9. कार्बन एवं उसके यौगिक</h2>
+<p>कार्बन का परमाणु क्रमांक 6 और संयोजकता 4 है। यह अनेक स्थिर सहसंयोजक यौगिक बनाता है। कार्बन की अपने ही परमाणुओं से लंबी शृंखला बनाने की क्षमता <b>श्रृंखलन</b> कहलाती है।</p>
+<ul>
+<li><b>हीरा:</b> प्रत्येक कार्बन चार अन्य कार्बन से जुड़ा; अत्यंत कठोर; विद्युत का कुचालक।</li>
+<li><b>ग्रेफाइट:</b> परतदार संरचना; मुलायम; विद्युत का चालक।</li>
+<li><b>फुलरीन:</b> खोखली पिंजरे जैसी संरचना; उदाहरण C₆₀।</li>
+<li><b>ग्राफीन:</b> कार्बन परमाणुओं की एक परमाणु मोटाई वाली परत।</li>
+</ul>
+<p><b>हाइड्रोकार्बन:</b> केवल कार्बन और हाइड्रोजन से बने यौगिक।</p>
+<ul>
+<li><b>एल्केन:</b> केवल एकल बंध; खुली शृंखला का सामान्य सूत्र CₙH₂ₙ₊₂; उदाहरण मीथेन CH₄, एथेन C₂H₆।</li>
+<li><b>एल्कीन:</b> कम-से-कम एक द्विबंध; सामान्य सूत्र CₙH₂ₙ; उदाहरण एथीन C₂H₄।</li>
+<li><b>एल्काइन:</b> कम-से-कम एक त्रिबंध; सामान्य सूत्र CₙH₂ₙ₋₂; उदाहरण एथाइन C₂H₂।</li>
+</ul>
+<p><b>क्रियात्मक समूह:</b> −OH अल्कोहल; −CHO एल्डिहाइड; &gt;C=O कीटोन; −COOH कार्बोक्सिलिक अम्ल; −X (F, Cl, Br, I) हैलो यौगिक।</p>
+<p><b>महत्वपूर्ण पदार्थ:</b> एथेनॉल रंगहीन ज्वलनशील द्रव; एसिटिक अम्ल सिरके का प्रमुख अम्ल; साबुन उच्च वसीय अम्लों के सोडियम/पोटैशियम लवण; डिटर्जेंट कृत्रिम सफाई पदार्थ; पॉलिमर मोनोमर की बड़ी शृंखला—पॉलीथीन, PVC, नायलॉन।</p>
+<p><b>साबुन की सफाई:</b> साबुन के अणु का एक सिरा जल-प्रिय और दूसरा तेल/चिकनाई-प्रिय होता है। ये मैल के चारों ओर मिसेल बनाते हैं। कठोर जल में Ca²⁺ और Mg²⁺ आयन साबुन के साथ अघुलनशील मैल बनाते हैं।</p>
+</section>
+<section class="page"><h2>10. गैसें और महत्वपूर्ण यौगिक</h2>
+<ul>
+<li><b>ऑक्सीजन (O₂):</b> श्वसन और दहन में सहायक; स्वयं ईंधन नहीं।</li>
+<li><b>नाइट्रोजन (N₂):</b> वायु का लगभग 78%; अपेक्षाकृत कम अभिक्रियाशील।</li>
+<li><b>कार्बन डाइऑक्साइड (CO₂):</b> ग्रीनहाउस गैस; अग्निशामक में उपयोग।</li>
+<li><b>कार्बन मोनोऑक्साइड (CO):</b> रंगहीन, गंधहीन, अत्यंत विषैली; हीमोग्लोबिन से दृढ़ता से जुड़ती है।</li>
+<li><b>अमोनिया (NH₃):</b> तीखी गंध, क्षारीय प्रकृति; उर्वरक निर्माण में उपयोग।</li>
+<li><b>हाइड्रोजन (H₂):</b> सबसे हल्की गैस; ज्वलनशील; ईंधन के रूप में उपयोग।</li>
+<li><b>सल्फर डाइऑक्साइड (SO₂):</b> तीखी गंध; वायु प्रदूषक और अम्लीय वर्षा में योगदान।</li>
+<li><b>ओजोन (O₃):</b> समतापमंडल में UV से रक्षा; धरातल के पास प्रदूषक।</li>
+<li><b>क्लोरीन (Cl₂):</b> पीली-हरी विषैली गैस; नियंत्रित मात्रा में जल कीटाणुशोधन।</li>
+</ul>
+<p><b>शुष्क वायु:</b> लगभग 78% नाइट्रोजन, 21% ऑक्सीजन और लगभग 1% अन्य गैसें (मुख्यतः आर्गन, CO₂ आदि)। जलवाष्प की मात्रा स्थान और मौसम के अनुसार बदलती है।</p>
+<p><b>औद्योगिक प्रक्रियाएँ:</b> हैबर प्रक्रिया—N₂ + 3H₂ ⇌ 2NH₃; कॉन्टैक्ट प्रक्रिया—SO₂ का ऑक्सीकरण करके सल्फ्यूरिक अम्ल निर्माण; क्लोर-क्षार प्रक्रिया—नमक के जलीय विलयन के विद्युत अपघटन से Cl₂, H₂ और NaOH।</p>
+</section>
+<section class="page"><h2>11. विलयन, सांद्रता और पृथक्करण</h2>
+<p><b>विलयन:</b> दो या अधिक पदार्थों का समांगी मिश्रण। अधिक मात्रा वाला घटक विलायक और कम मात्रा वाला विलेय कहलाता है।</p>
+<ul>
+<li><b>असंतृप्त:</b> दिए गए ताप पर और विलेय घुल सकता है।</li>
+<li><b>संतृप्त:</b> दिए गए ताप पर अधिक विलेय सामान्यतः नहीं घुलता।</li>
+<li><b>अतिसंतृप्त:</b> संतृप्त विलयन से अधिक विलेय रख सकता है; अस्थिर हो सकता है।</li>
+<li><b>विलेयता:</b> निश्चित ताप पर निश्चित मात्रा के विलायक में घुल सकने वाले विलेय की अधिकतम मात्रा।</li>
+</ul>
+<p><b>सांद्रता के सूत्र:</b> द्रव्यमान प्रतिशत = (विलेय का द्रव्यमान ÷ विलयन का द्रव्यमान) × 100। आयतन प्रतिशत = (विलेय का आयतन ÷ विलयन का आयतन) × 100। मोलरता = विलेय के मोल ÷ विलयन का आयतन (लीटर में)। घनत्व = द्रव्यमान ÷ आयतन।</p>
+<ul>
+<li><b>छानना:</b> कण आकार/अघुलनशीलता के आधार पर—पानी से रेत।</li>
+<li><b>वाष्पीकरण:</b> समुद्री जल से नमक।</li>
+<li><b>आसवन:</b> क्वथनांक के अंतर से—जल से घुले पदार्थ अलग करना।</li>
+<li><b>प्रभाजी आसवन:</b> पास-पास क्वथनांक वाले द्रव—पेट्रोलियम अंश, द्रव वायु।</li>
+<li><b>क्रिस्टलीकरण:</b> शुद्ध कॉपर सल्फेट क्रिस्टल।</li>
+<li><b>अपकेंद्रण:</b> दूध से क्रीम अलग करना।</li>
+<li><b>क्रोमैटोग्राफी:</b> स्याही के रंग अलग करना।</li>
+<li><b>पृथक्करण कीप:</b> तेल और पानी जैसे अमिश्रणीय द्रव।</li>
+</ul>
+</section>
+<section class="page"><h2>12. दैनिक जीवन में रसायन विज्ञान</h2>
+<ul>
+<li><b>सिरका:</b> एसिटिक अम्ल का पतला विलयन; खाद्य पदार्थों में।</li>
+<li><b>बेकिंग पाउडर:</b> बेकिंग सोडा + खाद्य अम्ल (आमतौर पर स्टार्च भी); केक फुलाने में।</li>
+<li><b>बेकिंग सोडा:</b> NaHCO₃; बेकिंग और अम्लता कम करने में।</li>
+<li><b>वाशिंग सोडा:</b> Na₂CO₃·10H₂O; कपड़े धोना और जल मृदु करना।</li>
+<li><b>टूथपेस्ट:</b> हल्के क्षारीय घटक मुख के अम्ल को निष्क्रिय करने में मदद करते हैं।</li>
+<li><b>चीनी:</b> सुक्रोज; ऊर्जा स्रोत।</li>
+<li><b>सामान्य नमक:</b> NaCl; भोजन और रासायनिक उद्योग में।</li>
+<li><b>ब्लीच:</b> अक्सर हाइपोक्लोराइट आधारित; कीटाणुशोधन/विरंजन। लेबल निर्देश जरूरी।</li>
+<li><b>LPG:</b> मुख्यतः प्रोपेन और ब्यूटेन; घरेलू ईंधन। <b>CNG:</b> मुख्यतः मीथेन; वाहन ईंधन।</li>
+<li><b>पैरासिटामोल:</b> औषधीय कार्बनिक यौगिक; दर्द/बुखार में निर्धारित मात्रा में।</li>
+</ul>
+<p><b>कठोर जल:</b> कैल्शियम और मैग्नीशियम के घुलनशील लवणों के कारण साबुन कम झाग देता है। अस्थायी कठोरता मुख्यतः बाइकार्बोनेट के कारण होती है और उबालने से हट सकती है। स्थायी कठोरता सामान्यतः सल्फेट/क्लोराइड के कारण होती है; वाशिंग सोडा या आयन-विनिमय से हटाई जा सकती है।</p>
+</section>
+<section class="page"><h2>13. ईंधन, दहन और ऊर्जा</h2>
+<p><b>ईंधन:</b> वह पदार्थ जो ऑक्सीजन के साथ अभिक्रिया करके उपयोगी ऊष्मा/ऊर्जा देता है। ईंधन की गुणवत्ता का महत्वपूर्ण माप <b>ऊष्मीय मान</b> है—पूर्ण दहन पर प्रति इकाई द्रव्यमान/आयतन प्राप्त ऊष्मा।</p>
+<ul>
+<li>लकड़ी/कोयला—ठोस ईंधन; धुआँ और कण प्रदूषण कर सकते हैं।</li>
+<li>पेट्रोल/डीजल—पेट्रोलियम से प्राप्त तरल ईंधन; मिश्रित हाइड्रोकार्बन।</li>
+<li>LPG—मुख्यतः प्रोपेन और ब्यूटेन।</li>
+<li>CNG—मुख्यतः मीथेन।</li>
+<li>बायोगैस—मुख्यतः मीथेन और CO₂; जैविक अपशिष्ट से।</li>
+<li>हाइड्रोजन—दहन पर मुख्य उत्पाद जल; पर्यावरणीय प्रभाव उत्पादन स्रोत पर निर्भर।</li>
+</ul>
+<p><b>पूर्ण दहन:</b> पर्याप्त ऑक्सीजन मिलने पर सामान्यतः CO₂ और जल बनते हैं। <b>अपूर्ण दहन:</b> CO और/या कालिख बन सकती है।</p>
+<p>कार्बन मोनोऑक्साइड विषैली है; बंद कमरे में ईंधन जलाना खतरनाक हो सकता है। आग के लिए ईंधन, ऑक्सीजन और पर्याप्त ताप—तीनों आवश्यक हैं; इसे <b>अग्नि त्रिकोण</b> कहते हैं।</p>
+</section>
+<section class="page"><h2>14. पर्यावरण रसायन एवं प्रदूषण</h2>
+<ul>
+<li><b>ग्रीनहाउस प्रभाव:</b> CO₂, CH₄, N₂O और जलवाष्प जैसी गैसें ऊष्मा रोकती हैं; अत्यधिक वृद्धि वैश्विक तापवृद्धि में योगदान देती है।</li>
+<li><b>अम्लीय वर्षा:</b> मुख्यतः SO₂ और NOₓ से बने अम्ल; जल, मिट्टी और इमारतों को नुकसान।</li>
+<li><b>ओजोन क्षय:</b> CFC जैसे पदार्थ समतापमंडलीय ओजोन को घटाते हैं; अधिक UV पृथ्वी तक पहुँचती है।</li>
+<li><b>जल प्रदूषण:</b> सीवेज, औद्योगिक अपशिष्ट और उर्वरक; रोग, यूट्रोफिकेशन और जलीय जीवन प्रभावित।</li>
+<li><b>वायु प्रदूषण:</b> कण पदार्थ, SO₂, NOₓ, CO और ओजोन; श्वसन/हृदय संबंधी जोखिम।</li>
+<li><b>यूट्रोफिकेशन:</b> जल में नाइट्रेट/फॉस्फेट की अधिकता से शैवाल वृद्धि और ऑक्सीजन की कमी।</li>
+</ul>
+<p><b>महत्वपूर्ण तथ्य:</b> समतापमंडलीय ओजोन परत हानिकारक UV किरणों को अवशोषित करती है। भूमि-स्तर का ओजोन द्वितीयक वायु प्रदूषक है। अम्लीय वर्षा का pH सामान्य वर्षा से कम होता है।</p>
+<p><b>जैव आवर्धन:</b> कुछ स्थायी विषैले पदार्थ खाद्य शृंखला के ऊँचे स्तरों पर अधिक सांद्र हो जाते हैं। जल कीटाणुशोधन में क्लोरीनीकरण किया जाता है; पेयजल में सुरक्षित मानक आवश्यक हैं।</p>
+</section>
+<section class="page"><h2>15. महत्वपूर्ण वैज्ञानिक, नियम और खोजें</h2>
+<ul>
+<li><b>जॉन डाल्टन:</b> आधुनिक परमाणु सिद्धांत।</li>
+<li><b>जे. जे. थॉमसन:</b> इलेक्ट्रॉन की खोज।</li>
+<li><b>अर्नेस्ट रदरफोर्ड:</b> नाभिकीय परमाणु मॉडल; अल्फा कण प्रकीर्णन प्रयोग।</li>
+<li><b>नील्स बोर:</b> हाइड्रोजन परमाणु का ऊर्जा-स्तर मॉडल।</li>
+<li><b>जेम्स चैडविक:</b> न्यूट्रॉन की खोज।</li>
+<li><b>दिमित्री मेंडलीफ:</b> तत्वों की आवर्त सारणी का प्रारंभिक व्यवस्थित रूप।</li>
+<li><b>हेनरी मोसले:</b> आधुनिक परमाणु क्रमांक आधारित आवर्त नियम का आधार।</li>
+<li><b>एंटोनी लैवॉज़िए:</b> द्रव्यमान संरक्षण का नियम।</li>
+<li><b>जोसेफ प्राउस्ट:</b> निश्चित अनुपात का नियम।</li>
+<li><b>अवोगाद्रो:</b> समान ताप-दाब पर गैसों के समान आयतन में अणुओं की समान संख्या।</li>
+</ul>
+<p><b>रसायन विज्ञान के प्रमुख नियम:</b> द्रव्यमान संरक्षण—अभिक्रिया में कुल द्रव्यमान संरक्षित रहता है। निश्चित अनुपात—शुद्ध यौगिक में तत्व निश्चित द्रव्यमान अनुपात में होते हैं। गुणित अनुपात—दो तत्व एक से अधिक यौगिक बनाएँ तो द्रव्यमान छोटे पूर्णांक अनुपात में होते हैं। अवोगाद्रो नियम—समान ताप और दाब पर गैसों के समान आयतन में अणुओं की संख्या समान होती है।</p>
+</section>
+<section class="page"><h2>16. परीक्षा के लिए त्वरित पुनरावृत्ति</h2>
+<ul>
+<li>परमाणु संख्या = प्रोटॉनों की संख्या। द्रव्यमान संख्या = प्रोटॉन + न्यूट्रॉन।</li>
+<li>इलेक्ट्रॉन का आवेश −1। आवर्त सारणी में 18 समूह और 7 आवर्त।</li>
+<li>सबसे अधिक विद्युतऋणात्मक तत्व—फ्लोरीन। द्रव धातु—पारा। द्रव अधातु—ब्रोमीन।</li>
+<li>विद्युत चालक अधातु—ग्रेफाइट। हीरा और ग्रेफाइट—कार्बन के अपररूप।</li>
+<li>वायु में सर्वाधिक गैस—नाइट्रोजन। हँसाने वाली/लाफिंग गैस—N₂O।</li>
+<li>सूखी बर्फ—ठोस CO₂। मार्श/दलदली गैस—मीथेन (CH₄)।</li>
+<li>बेकिंग सोडा—NaHCO₃। वाशिंग सोडा—Na₂CO₃·10H₂O।</li>
+<li>प्लास्टर ऑफ पेरिस—CaSO₄·½H₂O। जिप्सम—CaSO₄·2H₂O।</li>
+<li>चूने का पानी—Ca(OH)₂ का विलयन। बिना बुझा चूना—CaO। बुझा चूना—Ca(OH)₂।</li>
+<li>सिरके में—एसिटिक अम्ल; चींटी के डंक में—फॉर्मिक अम्ल; दही में—लैक्टिक अम्ल; नींबू में—सिट्रिक अम्ल।</li>
+<li>ओजोन—O₃; अमोनिया—NH₃; कार्बन मोनोऑक्साइड—CO (विषैली गैस)।</li>
+<li>पीतल—ताँबा + जस्ता; काँसा—ताँबा + टिन; स्टेनलेस स्टील में क्रोमियम, प्रायः निकेल भी।</li>
+<li>लोहे में जंग—ऑक्सीजन और नमी की उपस्थिति में जलयोजित आयरन ऑक्साइड।</li>
+<li>उत्प्रेरक—अभिक्रिया की गति बदलता है, स्वयं स्थायी रूप से खर्च नहीं होता।</li>
+</ul>
+</section>
+<section class="page"><h2>17. जरूरी सूत्र और संख्यात्मक संबंध</h2>
+<ul>
+<li>द्रव्यमान संख्या: A = प्रोटॉन + न्यूट्रॉन।</li>
+<li>न्यूट्रॉन: n = A − Z।</li>
+<li>उदासीन परमाणु: प्रोटॉन = इलेक्ट्रॉन।</li>
+<li>कोश की अधिकतम क्षमता: 2n²।</li>
+<li>घनत्व: ρ = द्रव्यमान / आयतन।</li>
+<li>मोल: n = दिया गया द्रव्यमान / मोलर द्रव्यमान।</li>
+<li>मोलरता: M = विलेय के मोल / विलयन का आयतन (लीटर)।</li>
+<li>द्रव्यमान प्रतिशत = (विलेय द्रव्यमान / विलयन द्रव्यमान) × 100।</li>
+<li>तनु जलीय विलयन के लिए: pH = −log₁₀[H⁺]।</li>
+</ul>
+<p><b>अवोगाद्रो नियतांक:</b> एक मोल में लगभग 6.022 × 10²³ कण होते हैं। कण परमाणु, अणु, आयन या अन्य निर्दिष्ट इकाइयाँ हो सकते हैं।</p>
+</section>
+<section class="page"><h2>18. अभ्यास के लिए बहुविकल्पीय प्रश्न</h2>
+<p><b>प्रश्न 1.</b> परमाणु संख्या किसकी संख्या बताती है? <br> (A) न्यूट्रॉन (B) प्रोटॉन (C) प्रोटॉन + न्यूट्रॉन (D) कक्ष</p><p><b>उत्तर:</b> B — परमाणु संख्या = प्रोटॉनों की संख्या।</p>
+<p><b>प्रश्न 2.</b> कौन-सा अधातु विद्युत का सुचालक है? <br>(A) सल्फर (B) फॉस्फोरस (C) ग्रेफाइट (D) ऑक्सीजन</p><p><b>उत्तर:</b> C — ग्रेफाइट में विस्थापित इलेक्ट्रॉन विद्युत चालन में मदद करते हैं।</p>
+<p><b>प्रश्न 3.</b> बेकिंग सोडा का सूत्र क्या है? <br>(A) NaCl (B) NaHCO₃ (C) NaOH (D) Na₂CO₃</p><p><b>उत्तर:</b> B — सोडियम हाइड्रोजन कार्बोनेट।</p>
+<p><b>प्रश्न 4.</b> वायु में सर्वाधिक मात्रा किस गैस की होती है? <br>(A) ऑक्सीजन (B) CO₂ (C) नाइट्रोजन (D) आर्गन</p><p><b>उत्तर:</b> C — शुष्क वायु में लगभग 78% नाइट्रोजन।</p>
+<p><b>प्रश्न 5.</b> 25°C पर pH 3 वाला विलयन कैसा होगा? <br>(A) क्षारीय (B) उदासीन (C) अम्लीय (D) धात्विक</p><p><b>उत्तर:</b> C — pH 7 से कम अम्लीय होता है।</p>
+<p><b>प्रश्न 6.</b> पीतल किन धातुओं की मिश्रधातु है? <br>(A) ताँबा और टिन (B) ताँबा और जस्ता (C) लोहा और कार्बन (D) एल्युमिनियम और ताँबा</p><p><b>उत्तर:</b> B — पीतल = ताँबा + जस्ता।</p>
+<p><b>प्रश्न 7.</b> मार्श गैस किसे कहते हैं? <br>(A) मीथेन (B) हाइड्रोजन (C) ऑक्सीजन (D) अमोनिया</p><p><b>उत्तर:</b> A — दलदली क्षेत्रों में जैविक पदार्थों के अपघटन से मीथेन बनती है।</p>
+<p><b>प्रश्न 8.</b> समस्थानिकों में क्या समान होता है? <br>(A) द्रव्यमान संख्या (B) न्यूट्रॉन संख्या (C) परमाणु संख्या (D) भौतिक अवस्था</p><p><b>उत्तर:</b> C — परमाणु संख्या समान, द्रव्यमान संख्या अलग।</p>
+<p><b>प्रश्न 9.</b> प्लास्टर ऑफ पेरिस का सूत्र है— <br>(A) CaSO₄·½H₂O (B) CaSO₄·2H₂O (C) CaCO₃ (D) CaO</p><p><b>उत्तर:</b> A — कैल्शियम सल्फेट हेमीहाइड्रेट।</p>
+<p><b>प्रश्न 10.</b> सबसे अधिक विद्युतऋणात्मक तत्व कौन है? <br>(A) ऑक्सीजन (B) क्लोरीन (C) फ्लोरीन (D) नाइट्रोजन</p><p><b>उत्तर:</b> C — फ्लोरीन।</p>
+<p><b>प्रश्न 11.</b> लोहे में जंग लगने के लिए मुख्यतः क्या आवश्यक है? <br>(A) नाइट्रोजन (B) ऑक्सीजन और नमी (C) केवल CO₂ (D) सूर्य प्रकाश</p><p><b>उत्तर:</b> B — ऑक्सीजन और जल/नमी आवश्यक भूमिका निभाते हैं।</p>
+<p><b>प्रश्न 12.</b> द्रव अधातु कौन-सा है? <br>(A) पारा (B) ब्रोमीन (C) आयोडीन (D) सल्फर</p><p><b>उत्तर:</b> B — ब्रोमीन सामान्य ताप पर द्रव अधातु है।</p>
+<p><b>प्रश्न 13.</b> सूखी बर्फ किसे कहते हैं? <br>(A) ठोस O₂ (B) ठोस N₂ (C) ठोस CO₂ (D) ठोस NH₃</p><p><b>उत्तर:</b> C — ठोस कार्बन डाइऑक्साइड।</p>
+<p><b>प्रश्न 14.</b> अम्ल और क्षार की अभिक्रिया से सामान्यतः क्या बनता है? <br>(A) धातु और गैस (B) लवण और जल (C) केवल ऑक्सीजन (D) कार्बन</p><p><b>उत्तर:</b> B — यह उदासीनीकरण अभिक्रिया है।</p>
+<p><b>प्रश्न 15.</b> एक मोल में कणों की संख्या लगभग कितनी है? <br>(A) 6.022 × 10²³ (B) 3 × 10⁸ (C) 9.8 (D) 1.6 × 10⁻¹⁹</p><p><b>उत्तर:</b> A — यह अवोगाद्रो नियतांक है।</p>
+</section>
+<section class="page"><h2>अंतिम अध्ययन रणनीति</h2>
+<ul>
+<li><b>पहला चरण:</b> अध्याय 1–8 से मूल रसायन विज्ञान की नींव मजबूत करें।</li>
+<li><b>दूसरा चरण:</b> कार्बन, गैसें, दैनिक जीवन, ईंधन और पर्यावरण वाले अध्याय पढ़ें।</li>
+<li><b>तीसरा चरण:</b> सूत्र और त्वरित पुनरावृत्ति तालिका नियमित दोहराएँ।</li>
+<li><b>चौथा चरण:</b> प्रत्येक टॉपिक के बाद बहुविकल्पीय प्रश्नों से अभ्यास करें।</li>
+<li>गलत प्रश्नों की अलग कॉपी बनाकर कारण लिखें—तथ्य की कमी, अवधारणा की गलती या जल्दबाजी।</li>
+</ul>
+<p><b>परीक्षा नोट:</b> प्रश्नों का अनुपात वर्ष और परीक्षा के अनुसार बदल सकता है। किसी एक परीक्षा में प्रश्नों की निश्चित संख्या की गारंटी नहीं होती।</p>
+</section>
+</main>
+<div class="foot"><input id="seek" type="range" min="1" value="1" aria-label="Choose page"><span id="num"></span></div>
+<script>
+const $=id=>document.getElementById(id),book=$('book'),body=document.body;
+const save=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},load=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+let P=[...document.querySelectorAll('.page')],N=P.length;
+const src=P.slice(1).map(s=>({title:s.querySelector('h2').textContent,blocks:[...s.children].slice(1).flatMap(c=>c.tagName==='UL'?[...c.children]:[c])}));
+const root0=document.documentElement;let curl=load('turn')!=='slide',i=0,fs=+load('fs')||19,drag=null,turn=null;
+const only=k=>P.forEach((p,n)=>p.style.display=n===k?'block':'none');
+function show(){only(i);$('num').textContent=i?`Page ${i} / ${N-1}`:'Cover';$('seek').value=i+1;save('pg',i);}
+// refill the pages like a book: overflow continues on the next page, the next title follows below it
+function paginate(){
+ const at=P[i]?.querySelector('[data-s]')?.dataset.s;P.slice(1).forEach(p=>p.remove());
+ let page,flow=true;
+ const add=()=>{page=document.createElement('section');page.className='page';page.style.display='block';book.append(page)};
+ const fits=()=>page.scrollHeight<=page.clientHeight+1;
+ const put=el=>{let box=page;if(el.tagName==='LI'){box=page.lastElementChild;if(!box||box.tagName!=='UL'){box=document.createElement('ul');page.append(box)}}box.append(el)};
+ const drop=el=>{const box=el.parentNode;el.remove();if(box.tagName==='UL'&&!box.children.length)box.remove()};
+ src.forEach((s,n)=>{
+  const head=document.createElement('h2');head.textContent=s.title;head.dataset.s=n;
+  if(!page||!flow)add();
+  page.append(head);
+  s.blocks.forEach(b=>{
+   const copy=deep=>{const c=b.cloneNode(deep);c.dataset.s=n;return c};
+   let el=copy(true);put(el);if(fits())return;
+   // fill this page to the last line, then carry the remaining words forward
+   flow=true;el.textContent='';let placed=false;
+   const split=node=>[...node.childNodes].flatMap(c=>c.nodeType===3?c.textContent.split(/(?<= )/).map(w=>document.createTextNode(w))
+    :c.firstChild?split(c).map(w=>{const e=c.cloneNode(false);e.append(w);return e}):[c.cloneNode()]);
+   split(b).forEach(w=>{
+    el.append(w);if(fits())return;
+    const rest=el.childNodes.length>1;
+    if(!rest){ // not even one line of this block fits here
+     drop(el);
+     const carry=page.lastElementChild===head;
+     if(!page.children.length||(carry&&page.children.length===1)){put(el);return}
+     if(carry)head.remove();add();if(carry)page.append(head);
+     if(placed)el.classList.add('cont');put(el);return}
+    w.remove();placed=true;add();el=copy(false);el.classList.add('cont');put(el);el.append(w);
+   });
+  });
+ });
+ P=[...book.querySelectorAll('.page')];N=P.length;$('seek').max=N;
+ i=at===undefined?0:Math.max(0,P.findIndex(p=>p.querySelector(`[data-s="${at}"]`)));show();
+}
+const svg=`<svg class="curl"><defs>
+<linearGradient id="gf" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#000" stop-opacity=".22"/><stop offset=".12" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".14"/></linearGradient>
+<linearGradient id="gs" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#000" stop-opacity=".4"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient></defs>
+<polygon id="sh" fill="url(#gs)"/><g style="filter:drop-shadow(0 0 12px rgba(0,0,0,.4))"><polygon id="bk" style="fill:var(--paper)"/></g><polygon id="lt" fill="url(#gf)"/></svg>`;
+function start(dir,y){
+ if(turn||i+dir<0||i+dir>=N)return false;
+ const from=i,W=book.clientWidth,H=book.clientHeight,top=P[from].scrollTop,leaf=P[from].cloneNode(true);
+ leaf.classList.add('leaf');only(i+dir);book.append(leaf);leaf.scrollTop=top;
+ if(!curl){turn={dir,W,H,leaf,under:P[i+dir],t:0,dy:0};pose(0,0);return true}
+ book.insertAdjacentHTML('beforeend',svg);
+ if(!from)book.lastElementChild.querySelector('#bk').style.fill='#1d5c45';
+ turn={dir,W,H,leaf,svg:book.lastElementChild,cy:y>H*.4?H:0,t:0,dy:0};pose(0,0);return true;
+}
+// cut a polygon along the fold line; keep the side where f >= 0
+function cut(pts,f){const out=[];pts.forEach((p,n)=>{const q=pts[(n+1)%pts.length],a=f(p),b=f(q);
+ if(a>=0)out.push(p);if(a*b<0){const k=a/(a-b);out.push([p[0]+(q[0]-p[0])*k,p[1]+(q[1]-p[1])*k])}});return out}
+// t: 0 = flat, 1 = fully turned. The corner of the page travels from right to left.
+function pose(t,dy){
+ const T=turn,{W,H,cy}=T;T.t=t;T.dy=dy;
+ if(T.under){T.leaf.style.transform=`translateX(${-T.dir*t*W}px)`;T.under.style.transform=`translateX(${T.dir*(1-t)*W}px)`;return}
+ let x=W-2*W*t,y=cy+(cy?-1:1)*H*.1*Math.sin(Math.PI*t)+dy*(1-t)*Math.min(1,t*5);
+ y=Math.max(0,Math.min(H,y));
+ const r=Math.hypot(x,y-cy);if(r>W){x*=W/r;y=cy+(y-cy)*W/r}
+ const L=Math.hypot(W-x,cy-y),nx=L?(W-x)/L:1,ny=L?(cy-y)/L:0,mx=(W+x)/2,my=(cy+y)/2;
+ const mir=p=>T.dir>0?p:[W-p[0],p[1]];
+ const d=p=>(p[0]-mx)*nx+(p[1]-my)*ny,rect=[[0,0],[W,0],[W,H],[0,H]];
+ const flat=L<1?rect:cut(rect,p=>-d(p)),gone=L<1?[]:cut(rect,d),flap=gone.map(p=>[p[0]-2*d(p)*nx,p[1]-2*d(p)*ny]);
+ T.leaf.style.clipPath=flat.length>2?`polygon(${flat.map(mir).map(p=>p[0]+'px '+p[1]+'px').join(',')})`:'polygon(0 0,0 0,0 0)';
+ const set=(id,pts)=>T.svg.querySelector('#'+id).setAttribute('points',pts.map(mir).join(' '));
+ set('sh',gone);set('bk',flap);set('lt',flap);
+ const grad=(id,len,s)=>{const g=T.svg.querySelector('#'+id);const a=mir([mx,my]),b=mir([mx+s*nx*len,my+s*ny*len]);[['x1',a[0]],['y1',a[1]],['x2',b[0]],['y2',b[1]]].forEach(a=>g.setAttribute(...a))};
+ grad('gf',Math.max(1,L/2),-1);grad('gs',Math.max(1,Math.min(60,L/3)),1);
+}
+function finish(ok){
+ const T=turn,from=T.t,dy=T.dy,to=ok?1:0,ms=200+600*Math.abs(to-from),t0=performance.now();T.busy=true;
+ (function frame(now){
+  const k=Math.max(0,Math.min(1,(now-t0)/ms)),e=(1-Math.cos(Math.PI*k))/2;pose(from+(to-from)*e,dy*(1-e));
+  if(k<1)return requestAnimationFrame(frame);
+  if(ok)i+=T.dir;T.leaf.remove();T.svg?.remove();if(T.under)T.under.style.transform='';turn=null;show();
+ })(t0);
+}
+const flip=d=>{if(start(d,book.clientHeight))finish(true)};
+body.onpointerdown=e=>{
+ if(!$('menu').hidden){if(!e.target.closest('.bar'))openMenu(false);return}
+ if(turn||e.target.closest('input,a,button'))return;drag={x:e.clientX,y:e.clientY,dir:0,p:0}};
+body.onpointermove=e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+ if(!drag.dir){if(Math.abs(dx)<8||Math.abs(dx)<Math.abs(dy)*.7)return;drag.dir=dx<0?1:-1;
+  if(!start(drag.dir,drag.y-book.getBoundingClientRect().top)){drag=null;return}
+  try{body.setPointerCapture(e.pointerId)}catch(_){}}
+ drag.p=Math.max(0,Math.min(1,-dx*drag.dir/(book.clientWidth*.85)));pose(drag.p,dy)};
+body.onpointerup=e=>{if(!drag)return;const d=drag;drag=null;
+ if(d.dir)return finish(d.p>.15);
+ if(book.contains(e.target)&&Math.abs(e.clientX-d.x)<10&&Math.abs(e.clientY-d.y)<10){const r=book.getBoundingClientRect();flip(e.clientX-r.left>r.width*.35?1:-1)}};
+body.onpointercancel=()=>{if(drag&&drag.dir)finish(false);drag=null};
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')flip(1);if(e.key==='ArrowLeft')flip(-1)});
+$('prev').onclick=()=>flip(-1);$('next').onclick=()=>flip(1);
+$('seek').oninput=e=>{if(turn)return show();i=e.target.value-1;show()};
+const look=()=>book.style.setProperty('--fs',fs+'px');
+const size=d=>{fs=Math.max(15,Math.min(27,fs+d));save('fs',fs);look();if(!turn)paginate()};
+$('minus').onclick=()=>size(-2);$('plus').onclick=()=>size(2);
+const isDark=()=>root0.dataset.theme?root0.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+const labels=()=>{$('night').textContent='Dark mode: '+(isDark()?'On':'Off');$('turnmode').textContent='Swipe: '+(curl?'3D पन्ना':'सीधा')};
+$('night').onclick=()=>{root0.dataset.theme=isDark()?'light':'dark';save('theme',root0.dataset.theme);labels()};
+$('turnmode').onclick=()=>{curl=!curl;save('turn',curl?'3d':'slide');labels()};
+const openMenu=o=>{$('menu').hidden=!o;$('gear').setAttribute('aria-expanded',o)};
+$('gear').onclick=()=>openMenu($('menu').hidden);
+if(load('theme'))root0.dataset.theme=load('theme');labels();
+const root=document.documentElement,enter=root.requestFullscreen||root.webkitRequestFullscreen;
+const isFull=()=>document.fullscreenElement||document.webkitFullscreenElement;
+if(!enter)$('full').hidden=true;
+$('full').onclick=()=>{const r=isFull()?(document.exitFullscreen||document.webkitExitFullscreen).call(document):enter.call(root);r?.catch?.(()=>{})};
+const changed=()=>{root.classList.toggle('full',!!isFull());$('full').textContent=isFull()?'✕ Exit':'⛶ Full';later()};
+let wait;const later=()=>{clearTimeout(wait);wait=setTimeout(()=>turn?later():paginate(),200)};
+document.onfullscreenchange=document.onwebkitfullscreenchange=changed;addEventListener('resize',later);
+look();paginate();document.fonts?.ready.then(later);
+</script>
+</body>
+</html>
